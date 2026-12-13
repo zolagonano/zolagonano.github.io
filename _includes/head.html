@@ -4,6 +4,11 @@
 
   <title>{% if page.title == site.author.name %}Zola Gonano · Decentralized Systems and Privacy{% elsif page.url == "/blog/" %}Privacy, Cryptography and Rust · Zola Gonano’s Blog{% else %}{{ page.title | escape }} · {{ site.author.name | escape }}{% endif %}</title>
 
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
   <link rel="stylesheet" href="{{ 'styles.css' | relative_url }}">
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ '/assets/apple-touch-icon-precomposed.png' | relative_url }}">
   <link rel="shortcut icon" href="{{ '/assets/favicon.ico' | relative_url }}">

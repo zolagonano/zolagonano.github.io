@@ -48,19 +48,3 @@
   --spacer-2: calc(var(--spacer) * 1.5);
   --spacer-3: calc(var(--spacer) * 3);
 }
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --body-color: var(--gray-300);
-    --body-bg: #131313;
-
-    --heading-color: #eee;
-
-    --link-color: mediumseagreen;
-    --link-hover-color: palegreen;
-
-    --border-color: rgba(255,255,255,.15);
-
-    --code-bg: #1A1A1A;
-  }
-}
