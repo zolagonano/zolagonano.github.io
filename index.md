@@ -1,7 +1,7 @@
 ---
 layout: homepage
 title: Zola Gonano
-description: Zola Gonano is a decentralized systems developer and privacy advocate. Explore recent writing, open source projects, and ways to get in touch.
+description: I'm Zola. I build decentralized systems and write about privacy, cryptography, and whatever else I'm curious about.
 image: /assets/sauropods/sauropod.png
 ---
 
