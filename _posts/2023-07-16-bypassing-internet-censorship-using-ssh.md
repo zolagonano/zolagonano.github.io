@@ -1,6 +1,8 @@
 ---
 title: Bypassing Internet Censorship Using SSH
 layout: post
+description: A guide to SSH tunneling for people facing internet censorship, with a look at the limits of using SSH as a proxy.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 series: Censorship
 ---

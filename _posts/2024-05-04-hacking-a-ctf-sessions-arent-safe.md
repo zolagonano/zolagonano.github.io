@@ -1,6 +1,8 @@
 ---
 title: "Hacking a CTF: Sessions aren't safe"
 layout: post
+description: What the Secure Session challenge on 247CTF taught me about the difference between signing session data and keeping it confidential.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 series: CTFs
 ---

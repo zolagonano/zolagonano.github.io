@@ -1,6 +1,8 @@
 ---
 title: "Digital Autonomism: Personal Autonomy through Technology"
 layout: post
+description: An argument for digital autonomism and the role of technology in giving people more control over their decisions and daily lives.
+last_modified_at: 2026-09-11
 Series: Crypto
 ---
 

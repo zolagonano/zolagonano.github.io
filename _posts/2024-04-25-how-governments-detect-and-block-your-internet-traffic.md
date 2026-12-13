@@ -1,6 +1,8 @@
 ---
 title: How Governments Detect and Block your Internet traffic 
 layout: post
+description: A technical overview of internet filtering in countries such as China and Iran and why encrypted traffic can still be identified and blocked.
+last_modified_at: 2026-09-11
 series: Censorship
 ---
 

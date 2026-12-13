@@ -1,6 +1,8 @@
 ---
 title: Creating a BlackHole Shell with 16 Lines of Rust Code
 layout: post
+description: Why I moved away from rbash and wrote a minimal login shell in 16 lines of Rust for users who do not need interactive shell access.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 ---
 

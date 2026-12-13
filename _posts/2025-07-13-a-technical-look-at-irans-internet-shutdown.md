@@ -1,6 +1,8 @@
 ---
 title: "A Technical Look at Iran’s Internet Shutdowns"
 layout: post
+description: How Iran’s National Information Network keeps domestic services running during internet shutdowns and what that means for people inside Iran.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 series: Censorship
 ---

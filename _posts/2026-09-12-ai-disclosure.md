@@ -1,6 +1,7 @@
 ---
 title: "AI Disclosure: My Blog Posts and Other Projects" 
 layout: post
+description: Where I use AI in my daily work and why I keep it out of my blog posts, books, and public coding projects.
 author: Zola Gonano
 --- 
 

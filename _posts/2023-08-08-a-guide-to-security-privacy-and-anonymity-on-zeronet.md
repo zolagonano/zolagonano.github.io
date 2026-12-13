@@ -1,6 +1,8 @@
 ---
 title: A Guide to Security, Privacy, and Anonymity on ZeroNet
 layout: post
+description: What other peers can learn about you on ZeroNet and how your network and browser settings affect security, privacy, and anonymity.
+last_modified_at: 2026-09-11
 series: ZeroNet
 ---
 

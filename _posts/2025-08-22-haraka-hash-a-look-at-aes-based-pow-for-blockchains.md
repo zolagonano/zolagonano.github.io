@@ -2,6 +2,8 @@
 title: "Haraka Hash: A Look at AES-based PoW for Blockchains"
 author: Zola Gonano
 layout: post
+description: What distinguishes Haraka from general-purpose hash functions and why its use of AES rounds is interesting for blockchain proof of work.
+last_modified_at: 2026-09-11
 ---
 
 > This post is written by a human being (me).

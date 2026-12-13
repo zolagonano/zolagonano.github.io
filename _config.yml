@@ -4,6 +4,23 @@ tagline: Where I share everything that Im interested in
 url: https://zola.ink
 baseurl: ""
 permalink: /blog/posts/:title
+twitter:
+  username: znanoznano
+  card: summary
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/sauropods/sauropod.png
+  - scope:
+      path: about.md
+    values:
+      canonical_url: https://zola.ink/
+      sitemap: false
+  - scope:
+      path: google01be29462fb04103.html
+    values:
+      sitemap: false
 
 # Gems
 plugins:

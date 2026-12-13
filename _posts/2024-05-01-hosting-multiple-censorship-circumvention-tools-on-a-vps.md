@@ -1,6 +1,8 @@
 ---
 title: Hosting Multiple Censorship Circumvention Tools on a VPS
 layout: post
+description: A guide to running several censorship circumvention services on one virtual private server for users facing internet restrictions.
+last_modified_at: 2026-09-11
 series: Censorship
 ---
 

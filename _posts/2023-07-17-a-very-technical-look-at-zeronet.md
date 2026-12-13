@@ -1,6 +1,8 @@
 ---
 title: A Very Technical Look at ZeroNet
 layout: post
+description: How ZeroNet publishes and distributes websites without a central server, from cryptographic signatures to peer-to-peer file sharing.
+last_modified_at: 2026-09-11
 series: ZeroNet
 ---
 

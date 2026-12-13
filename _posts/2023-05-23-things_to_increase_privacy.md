@@ -1,6 +1,8 @@
 ---
 title: Few simple things that can increase your privacy significantly
 layout: post
+description: Everyday privacy habits, from limiting what you share and using a password manager to encrypting devices and questioning VPN advertising.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 series: Privacy
 ---

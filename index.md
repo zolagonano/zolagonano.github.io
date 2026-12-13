@@ -1,7 +1,7 @@
 ---
 layout: homepage
 title: Zola Gonano
-description: Webpage of a pseudonymous cryptoanarchist
+description: Zola Gonano is a decentralized systems developer and privacy advocate. Explore recent writing, open source projects, and ways to get in touch.
 image: /assets/sauropods/sauropod.png
 ---
 

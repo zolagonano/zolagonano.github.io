@@ -2,6 +2,8 @@
 title: "Protect The Freedom Money (Monero)"
 author: Zola Gonano
 layout: post
+description: Why Qubic’s share of Monero mining raised concerns about a possible 51% attack and what independent miners can do for the network.
+last_modified_at: 2026-09-11
 ---
 
 > This post is written by a human being (me).

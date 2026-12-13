@@ -2,7 +2,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>{% if page.title == "Home" %}{{ site.author.name }}{% if site.tagline %} &middot; Blog{% endif %}{% else %}{% if page.title == site.author.name %}{{ site.author.name }} &middot; HomePage{% else %}{{ page.title }} &middot; {{ site.author.name }}{% endif %}{% endif %}</title>
+  <title>{% if page.title == site.author.name %}Zola Gonano · Decentralized Systems and Privacy{% elsif page.url == "/blog/" %}Privacy, Cryptography and Rust · Zola Gonano’s Blog{% else %}{{ page.title | escape }} · {{ site.author.name | escape }}{% endif %}</title>
 
   <link rel="stylesheet" href="{{ 'styles.css' | relative_url }}">
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ '/assets/apple-touch-icon-precomposed.png' | relative_url }}">
@@ -10,5 +10,28 @@
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ 'atom.xml' | relative_url }}">
 
   {% seo title=false %}
+  {% if page.url == "/" %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.author.name | jsonify }},
+      "url": {{ "/" | absolute_url | jsonify }},
+      "sameAs": [{{ site.author.url | jsonify }}, "https://mastodon.online/@znano", "https://x.com/znanoznano"]
+    }
+  </script>
+  {% elsif page.layout == "post" %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ "/" | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": {{ "/blog/" | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}}
+      ]
+    }
+  </script>
+  {% endif %}
 
 </head>

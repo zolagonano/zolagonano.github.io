@@ -2,6 +2,8 @@
 title: "Replicating Continuwuity without touching the codebase"
 author: Zola Gonano
 layout: post
+description: How I approached RocksDB replication for the Continuwuity Matrix homeserver without modifying the application’s source code.
+last_modified_at: 2026-09-11
 ---
 
 > This post is written by a human being (me).

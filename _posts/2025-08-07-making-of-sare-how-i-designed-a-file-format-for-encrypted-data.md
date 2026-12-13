@@ -3,6 +3,8 @@ title: "Making of SARE: How I Designed a File Format for Encrypted Data"
 author: Zola Gonano
 series: Making of SARE
 layout: post
+description: Why SARE needed its own encrypted file format and how I chose to organize the data needed to decrypt a file.
+last_modified_at: 2026-09-11
 ---
 
 > This post is written by a human being (me).

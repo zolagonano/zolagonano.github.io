@@ -1,6 +1,8 @@
 ---
 title: "How Monero Fulfilled Satoshi's Promise"
 layout: post
+description: Why I think Monero’s privacy features bring it closer to Satoshi Nakamoto’s vision of peer-to-peer electronic cash.
+last_modified_at: 2026-09-11
 series: Crypto
 has_math: true
 ---

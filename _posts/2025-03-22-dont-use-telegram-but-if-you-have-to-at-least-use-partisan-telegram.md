@@ -1,6 +1,8 @@
 ---
 title: "Don't use Telegram, but if you have to, at least use Partisan Telegram"
 layout: post
+description: Why I discourage activists from relying on Telegram and what Partisan Telegram offers people who still need to use the service.
+last_modified_at: 2026-09-11
 series: Privacy
 ---
 

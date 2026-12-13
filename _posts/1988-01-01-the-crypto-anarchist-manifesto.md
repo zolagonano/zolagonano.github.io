@@ -1,5 +1,6 @@
 ---
 layout: post
+description: Timothy C. May’s 1988 manifesto on how cryptography and anonymous communication could change commerce, politics, and the power of the state.
 title: The crypto anarchist manifesto (Timothy C. May)
 author: Timothy C. May
 ---

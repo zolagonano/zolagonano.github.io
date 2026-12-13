@@ -1,6 +1,8 @@
 ---
 title: VerusCoin, Everything that Ethereum Isn't
 layout: post
+description: What drew me to VerusCoin and how its approach to decentralized currencies and blockchain infrastructure compares with Ethereum.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 ---
 

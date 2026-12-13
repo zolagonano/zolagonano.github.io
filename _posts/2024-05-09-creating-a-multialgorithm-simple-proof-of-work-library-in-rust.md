@@ -1,6 +1,8 @@
 ---
 title: "Creating a Muti-Algorithm simple Proof-Of-Work library in Rust"
 layout: post
+description: Building a Rust proof-of-work library that supports multiple hashing algorithms, including Argon2, through a common interface.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: Creating an Encrypted Portable Container for ZeroNet
 layout: post
+description: How I keep my ZeroNet data in an encrypted portable container so I can use it on two Linux machines without syncing separate copies.
+last_modified_at: 2026-09-11
 series: ZeroNet
 ---
 

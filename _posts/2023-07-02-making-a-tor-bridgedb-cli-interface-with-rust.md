@@ -1,6 +1,8 @@
 ---
 title: Making A Tor BridgeDB CLI interface with Rust
 layout: post
+description: A walkthrough of building a Rust command-line client for Tor BridgeDB and requesting Tor bridges from the terminal.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 series: Censorship
 ---

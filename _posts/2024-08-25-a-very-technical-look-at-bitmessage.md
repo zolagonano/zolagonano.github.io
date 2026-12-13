@@ -1,6 +1,8 @@
 ---
 title: "A Very Technical Look at BitMessage: Learning From a Dead Project"
 layout: post
+description: A look inside the Bitmessage protocol and what its approach to private, decentralized messaging can teach developers of new systems.
+last_modified_at: 2026-09-11
 series: BitMessage
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: "Hacking a CTF: Do not use ECB mode for encryption"
 layout: post
+description: A 247CTF cryptography challenge illustrates why ECB mode leaks patterns in encrypted data and why the choice of cipher mode matters.
+last_modified_at: 2026-09-11
 author: Zola Gonano
 series: CTFs
 ---

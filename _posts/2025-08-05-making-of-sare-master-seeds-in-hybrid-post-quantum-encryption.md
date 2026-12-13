@@ -2,6 +2,8 @@
 title: "Making of SARE: Master Seeds in Hybrid Post-Quantum Encryption"
 author: Zola Gonano
 layout: post
+description: How I designed master seeds for SARE, a hybrid post-quantum encryption project for protecting data at rest.
+last_modified_at: 2026-09-11
 series: Making of SARE
 ---
 

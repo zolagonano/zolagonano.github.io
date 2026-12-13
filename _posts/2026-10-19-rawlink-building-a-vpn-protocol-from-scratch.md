@@ -1,6 +1,7 @@
 ---
 title: "RawLink: Building a VPN Protocol From Scratch"
 layout: post
+description: The design decisions behind RawLink, my attempt to build a simple, reliable VPN protocol from scratch while keeping overhead low.
 author: Zola Gonano
 series: Censorship
 ---
