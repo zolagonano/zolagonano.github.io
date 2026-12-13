@@ -1,70 +1,80 @@
-- name: "A Ninja's Handbook"
-  url: "https://github.com/zolagonano/a-ninjas-handbook"
-  description: "A book on privacy, security, and anonymity online."
+- name: "RawLink"
+  url: "https://github.com/zolagonano/RawLink"
+  description: "An encrypted multi-carrier tunnel with built-in obfuscation."
   highlight: true
 
 - name: "SARE"
   url: "https://github.com/SareProject"
-  description: "A Quantum-Safe encryption tool."
+  description: "A GPG-like file encryption tool that combines classical and post-quantum cryptography."
+  highlight: true
+
+- name: "No Need To Trust"
+  url: "https://github.com/zolagonano/no-need-to-trust"
+  description: "My book about decentralizing money, the internet, and everything else. [Read it online](https://zola.ink/no-need-to-trust/){:.read-online}."
+  highlight: true
+
+- name: "A Ninja's Handbook"
+  url: "https://github.com/zolagonano/a-ninjas-handbook"
+  description: "A book on privacy, security, and anonymity online. [Read it online](https://zola.ink/a-ninjas-handbook){:.read-online}."
+  highlight: true
+
+- name: "fire-ninja-bot"
+  url: "https://github.com/zolagonano/fire-ninja-bot"
+  description: "A Telegram bot that runs on Cloudflare Workers and shares proxies and censorship circumvention tools."
+  highlight: true
+
+- name: "torbridge-cli"
+  url: "https://github.com/zolagonano/torbridge-cli"
+  description: "A command-line tool for requesting Tor bridges from BridgeDB."
+  highlight: true
+
+- name: "STOG"
+  url: "https://github.com/zolagonano/stog"
+  description: "A static blog generator that turns Markdown files into a website."
   highlight: true
 
 - name: "CiEnLi"
   url: "https://github.com/zolagonano/cienli"
-  description: "A library of historical ciphers implemented in rust."
+  description: "A Rust library of historical ciphers."
   highlight: false
 
-- name: "STOG"
-  url: "https://github.com/zolagonano/stog"
-  description: "A static blog generator from markdown files."
+- name: "proxy-scraper"
+  url: "https://github.com/zolagonano/proxy-scraper"
+  description: "A Rust command-line tool that collects proxy addresses from web pages."
   highlight: true
 
 - name: "Qr-Api"
-  url: "https://github.com/zolagonano/qrru"
-  description: "A CLI tool to encode and decode qr-codes."
-  highlight: false
-
-- name: "Rasswd"
-  url: "https://github.com/zolagonano/rasswd"
-  description: "A simple and fast password generator." 
-  highlight: false
-
-- name: "QrRu"
-  url: "https://github.com/zolagonano/qrru"
-  description: "A CLI tool to encode and decode qr-codes."
-  highlight: false
-
-- name: "torbridge-cli"
-  url: "https://github.com/zolagonano/torbridge-cli"
-  description: "A CLI tool to get Tor Bridges from BridgeDB."
-  highlight: true
-
-- name: "Awesome Wizard"
-  url: "https://github.com/zolagonano/awesome-wizard"
-  description: "A list of wizard scripts."
+  url: "https://github.com/zolagonano/qr-api"
+  description: "A Rust API for encoding and decoding QR codes."
   highlight: false
 
 - name: "Awesome ZeroNet"
   url: "https://github.com/zolagonano/awesome-zeronet"
-  description: "An Awesome & curated list of ZeroNet implementations, plugins, tools, and zites."
+  description: "A curated list of ZeroNet implementations, plugins, tools, and zites."
   highlight: true
 
-- name: "proxy-scraper"
-  url: "https://github.com/zolagonano/proxy-scraper"
-  description: "The Proxy Scraper is a Rust command-line tool that allows users to scrape proxy information from URLs."
-  highlight: true
-
-- name: "slowed-reverb"
-  url: "https://github.com/zolagonano/slowed-reverb"
-  description: "A shell script that generates slowed reverbed videos."
+- name: "QrRu"
+  url: "https://github.com/zolagonano/qrru"
+  description: "A command-line tool for encoding and decoding QR codes."
   highlight: false
 
 - name: "portable-zeronet"
   url: "https://github.com/zolagonano/portable-zeronet"
-  description: "A simple tool in Bash that helps you make your ZeroNet Bundle Portable."
+  description: "A Bash script that makes a ZeroNet installation portable."
   highlight: false
 
-- name: "fire-ninja-bot"
-  url: "https://github.com/zolagonano/fire-ninja-bot"
-  description: "A Telegram bot implemented as a Cloudflare Worker providing variety of proxies and censorship-bypassing tools scraped from the Internet."
-  highlight: true
+- name: "Rasswd"
+  url: "https://github.com/zolagonano/rasswd"
+  description: "A simple, fast password generator."
+  highlight: false
+
+- name: "slowed-reverb"
+  url: "https://github.com/zolagonano/slowed-reverb"
+  description: "A shell script that slows down videos and adds reverb to the audio."
+  highlight: false
+
+- name: "Awesome Wizard"
+  url: "https://github.com/zolagonano/awesome-wizard"
+  description: "A collection of wizard scripts."
+  highlight: false
 

@@ -92,6 +92,12 @@ a {
   text-decoration-color: #408c72;
 }
 
+a.read-online {
+  font-size: .94em;
+
+  &:not(:hover):not(:focus) { opacity: .82; }
+}
+
 a:hover, .masthead-title a:hover, .post-title a:hover {
   color: var(--link-hover-color);
   text-decoration-color: currentColor;
