@@ -1,0 +1,38 @@
+<script defer src="{{ '/assets/mermaid-11.17.2/mermaid.min.js' | relative_url }}"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const root = document.documentElement;
+  const styles = getComputedStyle(root);
+  const color = name => styles.getPropertyValue(`--${name}`).trim();
+  const diagrams = Array.from(document.querySelectorAll('article.post pre > code.language-mermaid'),
+    code => ({ container: code.parentElement, source: code.textContent }));
+
+  async function renderDiagrams() {
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: 'base',
+      themeVariables: {
+        darkMode: root.dataset.theme === 'dark',
+        fontFamily: 'var(--body-font)',
+        fontSize: '14px',
+        background: color('body-bg'),
+        primaryColor: color('code-bg'),
+        primaryTextColor: color('heading-color'),
+        primaryBorderColor: color('link-color'),
+        lineColor: color('gray-500'),
+        edgeLabelBackground: color('body-bg')
+      },
+      flowchart: { padding: 8, nodeSpacing: 20, rankSpacing: 24 }
+    });
+
+    for (const [index, { container, source }] of diagrams.entries()) {
+      const { svg } = await mermaid.render(`diagram-${index}`, source);
+      container.classList.add('diagram');
+      container.innerHTML = svg;
+    }
+  }
+
+  new MutationObserver(renderDiagrams).observe(root, { attributeFilter: ['data-theme'] });
+  renderDiagrams();
+});
+</script>

@@ -23,6 +23,17 @@ pre {
   overflow: auto;
 }
 
+.diagram {
+  margin-block: var(--spacer);
+  white-space: normal;
+
+  svg {
+    display: block;
+    margin-inline: auto;
+    max-height: 22rem;
+  }
+}
+
 .highlight {
   padding: var(--spacer);
   margin-bottom: var(--spacer);

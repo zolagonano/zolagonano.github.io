@@ -33,6 +33,10 @@ layout: default
   {{ content }}
 </article>
 
+{% if content contains '<pre><code class="language-mermaid">' %}
+{% include mermaid.html %}
+{% endif %}
+
 {% if site.related_posts != empty %}
 <aside class="related">
   {% if page.series %}

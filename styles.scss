@@ -17,18 +17,17 @@
 // Designed, built, and released under MIT license by @mdo. Learn more at
 // https://github.com/poole/poole.
 
-@import "variables";
-@import "base";
-@import "type";
-@import "syntax";
-@import "code";
-@import "layout";
-@import "masthead";
-@import "posts";
-//@import "pagination";
-@import "message";
-@import "toc";
-@import "theme";
+@use "variables";
+@use "base";
+@use "type";
+@use "syntax";
+@use "code";
+@use "layout";
+@use "masthead";
+@use "posts";
+@use "message";
+@use "toc";
+@use "theme";
 
 // Sass for creating the swatches
 .colors {
