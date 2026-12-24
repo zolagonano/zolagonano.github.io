@@ -39,7 +39,7 @@ Also, you can follow me on social media:
 
 - [zolagonano](https://github.com/zolagonano) at github.com
 - <a rel="me" href="https://mastodon.online/@znano">znano</a> at mastodon.online
-- [znanoznano](https://x.com/znanoznano) at twitter.com
+- [zolagonano](https://x.com/zolagonano) at twitter.com
 
 ## Donate/Support:
 
